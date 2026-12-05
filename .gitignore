@@ -1,0 +1,14 @@
+# log & sampah runtime
+*.log
+Thumbs.db
+desktop.ini
+.DS_Store
+__pycache__/
+*.pyc
+
+# arsip lokal
+_backup/
+
+# artefak uji (berkas besar)
+_test/**/*.obj
+_test/**/*.png
