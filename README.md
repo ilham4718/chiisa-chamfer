@@ -28,12 +28,12 @@ Chamfer edge ala Inventor: potong sudut tajam dengan bidang datar miring, plus r
 
 1. Tutup SketchUp.
 2. Extension Manager > Install Extension -> pilih `dist/chiisa_chamfer_v0.3.2.rbz`.
-3. Atau salin manual: `chiisa_chamfer.rbz` dan folder `chiisa_chamfer/` ke `%APPDATA%\SketchUp\SketchUp 20XX\SketchUp\Plugins\`.
+3. Atau salin manual: `chiisa_chamfer.rb` dan folder `chiisa_chamfer/` ke `%APPDATA%\SketchUp\SketchUp 20XX\SketchUp\Plugins\`.
 
 ## Struktur
 
 ```text
-chiisa_chamfer.rb        # loader extension
+chiisa_chamfer.rb           # loader extension
 chiisa_chamfer/          # modul plugin + ikon
 _test/                     # uji headless (tanpa SketchUp)
 dist/                      # riwayat rbz
