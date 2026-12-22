@@ -46,4 +46,6 @@ dist/                      # riwayat rbz
 
 ## Lisensi
 
-Belum ditetapkan. Semua hak dipegang penulis.
+MIT, lihat [LICENSE](LICENSE). Bebas dipakai, diubah, dan dibagikan asal atribusi dipertahankan.
+
+Plugin ini tidak resmi dan tidak berafiliasi dengan Trimble Inc. atau SketchUp. Merek dan data katalog yang disebut adalah milik pemiliknya masing-masing.
